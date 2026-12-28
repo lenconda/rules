@@ -1,0 +1,20 @@
+payload:
+  - '+.mui.com'
+  - '+.nixos.org'
+  - '+.cloudflare.com'
+  - '+.amazonaws.com'
+  - '+.elephant-ipcheck.com'
+  - '+.jsjc456789.com'
+  - gate-rank.com
+  - '+.npmjs.org'
+  - '+.colosseo.it'
+  - '+.jetbrains.com'
+  - '+.deepseek.com'
+  - '+.prss.microsoft.com'
+  - '+.maven.apache.org'
+  - maven.norantec.com
+  - '+.mozilla.org'
+  - '+.cdn.mozilla.net'
+  - mayor.norantec.com
+  - '+.vpn07.com'
+  - vpn07.com
