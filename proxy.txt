@@ -18,3 +18,4 @@ payload:
   - mayor.norantec.com
   - '+.vpn07.com'
   - vpn07.com
+  - model-catalog.norantec.com
