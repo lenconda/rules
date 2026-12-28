@@ -9,7 +9,6 @@ payload:
   - '+.npmjs.org'
   - '+.colosseo.it'
   - '+.jetbrains.com'
-  - '+.deepseek.com'
   - '+.prss.microsoft.com'
   - '+.maven.apache.org'
   - maven.norantec.com
