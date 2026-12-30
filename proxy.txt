@@ -19,3 +19,5 @@ payload:
   - vpn07.com
   - model-catalog.norantec.com
   - '+.elephant111.org'
+  - endpoints.getnauti.app
+  - development-endpoints.getnauti.app
